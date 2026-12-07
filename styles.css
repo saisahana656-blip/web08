@@ -1,0 +1,391 @@
+
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6fb;
+    color: #172554;
+    line-height: 1.6;
+}
+
+/* Navigation using Flexbox */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #071b49;
+    color: white;
+    padding: 15px 7%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #fbbf24;
+    margin-left: 5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #fbbf24;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #071b49, #164e9b);
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #fbbf24;
+    color: #071b49;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #f59e0b;
+}
+
+/* Common Sections */
+.section {
+    padding: 60px 7%;
+}
+
+.section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+/* Match Controls */
+.match-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+#teamFilter {
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+}
+
+.view-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.view-buttons button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #dbeafe;
+    color: #071b49;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.view-buttons button.active {
+    background-color: #071b49;
+    color: white;
+}
+
+/* Match Cards using CSS Grid */
+.match-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.match-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    border-top: 4px solid #fbbf24;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.match-card:hover {
+    transform: translateY(-5px);
+}
+
+.match-header {
+    color: #64748b;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.match-card h3 {
+    font-size: 23px;
+    color: #071b49;
+    margin-bottom: 10px;
+}
+
+.match-card p {
+    margin-bottom: 10px;
+}
+
+.match-info {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.price {
+    color: #15803d;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.book-btn {
+    display: block;
+    text-align: center;
+    background-color: #071b49;
+    color: white;
+    padding: 11px;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.book-btn:hover {
+    background-color: #164e9b;
+}
+
+/* List View */
+.match-grid.list-view {
+    grid-template-columns: 1fr;
+}
+
+.match-grid.list-view .match-card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+.match-grid.list-view .match-card h3 {
+    margin: 0;
+}
+
+.match-grid.list-view .match-card p {
+    margin: 0;
+}
+
+.match-grid.list-view .book-btn {
+    margin: 0 0 0 auto;
+    min-width: 140px;
+}
+
+.no-matches {
+    text-align: center;
+    padding: 25px;
+    font-weight: bold;
+    color: #64748b;
+}
+
+/* Guidelines using CSS Grid */
+.guidelines {
+    background-color: #eaf0fb;
+}
+
+.guideline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.guideline-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+}
+
+.guideline-card h3 {
+    margin-bottom: 12px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #071b49;
+    color: white;
+}
+
+/* Tablet Responsive Layout */
+@media (max-width: 900px) {
+    .match-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .guideline-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .hero-content h1 {
+        font-size: 38px;
+    }
+}
+
+/* Mobile Responsive Layout */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 15px 5%;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        gap: 15px;
+        padding-top: 20px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 300px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 40px 5%;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .match-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guideline-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .match-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    #teamFilter {
+        width: 100%;
+    }
+
+    .view-buttons {
+        width: 100%;
+    }
+
+    .view-buttons button {
+        flex: 1;
+    }
+
+    .match-grid.list-view .match-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .match-grid.list-view .match-card h3 {
+        margin-bottom: 10px;
+    }
+
+    .match-grid.list-view .match-card p {
+        margin-bottom: 10px;
+    }
+
+    .match-grid.list-view .book-btn {
+        margin: 10px 0 0;
+        width: 100%;
+    }
+}

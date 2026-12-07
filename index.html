@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Ticket Booking - Activity 8</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">IPL<span>2026</span></div>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#matches">Matches</a>
+            <a href="#guidelines">Guidelines</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Experience the IPL!</h1>
+            <p>Book your tickets and enjoy the excitement of cricket.</p>
+            <a href="#matches" class="btn">Explore Matches</a>
+        </div>
+    </section>
+
+    <!-- Match Schedule -->
+    <section class="section" id="matches">
+        <h2>Upcoming Matches</h2>
+
+        <div class="match-controls">
+            <select id="teamFilter">
+                <option value="all">All Teams</option>
+                <option value="CSK">Chennai Super Kings</option>
+                <option value="RCB">Royal Challengers Bengaluru</option>
+                <option value="MI">Mumbai Indians</option>
+                <option value="KKR">Kolkata Knight Riders</option>
+                <option value="SRH">Sunrisers Hyderabad</option>
+                <option value="RR">Rajasthan Royals</option>
+                <option value="DC">Delhi Capitals</option>
+                <option value="PBKS">Punjab Kings</option>
+                <option value="GT">Gujarat Titans</option>
+                <option value="LSG">Lucknow Super Giants</option>
+            </select>
+
+            <div class="view-buttons">
+                <button id="gridBtn" class="active">Grid View</button>
+                <button id="listBtn">List View</button>
+            </div>
+        </div>
+
+        <div class="match-grid" id="matchContainer">
+
+            <article class="match-card" data-teams="CSK RCB">
+                <div class="match-header">Match 1</div>
+                <h3>CSK vs RCB</h3>
+                <p>Chennai Super Kings vs Royal Challengers Bengaluru</p>
+                <p class="match-info">📍 Bengaluru</p>
+                <p class="match-info">📅 15 April 2026</p>
+                <p class="price">Tickets from ₹1,000</p>
+                <a href="#contact" class="book-btn">Book Tickets</a>
+            </article>
+
+            <article class="match-card" data-teams="MI KKR">
+                <div class="match-header">Match 2</div>
+                <h3>MI vs KKR</h3>
+                <p>Mumbai Indians vs Kolkata Knight Riders</p>
+                <p class="match-info">📍 Mumbai</p>
+                <p class="match-info">📅 18 April 2026</p>
+                <p class="price">Tickets from ₹1,200</p>
+                <a href="#contact" class="book-btn">Book Tickets</a>
+            </article>
+
+            <article class="match-card" data-teams="SRH RR">
+                <div class="match-header">Match 3</div>
+                <h3>SRH vs RR</h3>
+                <p>Sunrisers Hyderabad vs Rajasthan Royals</p>
+                <p class="match-info">📍 Hyderabad</p>
+                <p class="match-info">📅 20 April 2026</p>
+                <p class="price">Tickets from ₹900</p>
+                <a href="#contact" class="book-btn">Book Tickets</a>
+            </article>
+
+            <article class="match-card" data-teams="DC PBKS">
+                <div class="match-header">Match 4</div>
+                <h3>DC vs PBKS</h3>
+                <p>Delhi Capitals vs Punjab Kings</p>
+                <p class="match-info">📍 Delhi</p>
+                <p class="match-info">📅 22 April 2026</p>
+                <p class="price">Tickets from ₹800</p>
+                <a href="#contact" class="book-btn">Book Tickets</a>
+            </article>
+
+            <article class="match-card" data-teams="GT LSG">
+                <div class="match-header">Match 5</div>
+                <h3>GT vs LSG</h3>
+                <p>Gujarat Titans vs Lucknow Super Giants</p>
+                <p class="match-info">📍 Ahmedabad</p>
+                <p class="match-info">📅 25 April 2026</p>
+                <p class="price">Tickets from ₹1,100</p>
+                <a href="#contact" class="book-btn">Book Tickets</a>
+            </article>
+
+            <article class="match-card" data-teams="RCB MI">
+                <div class="match-header">Match 6</div>
+                <h3>RCB vs MI</h3>
+                <p>Royal Challengers Bengaluru vs Mumbai Indians</p>
+                <p class="match-info">📍 Bengaluru</p>
+                <p class="match-info">📅 28 April 2026</p>
+                <p class="price">Tickets from ₹1,500</p>
+                <a href="#contact" class="book-btn">Book Tickets</a>
+            </article>
+
+        </div>
+
+        <p id="noMatches" class="no-matches" hidden>
+            No matches found for the selected team.
+        </p>
+    </section>
+
+    <!-- Guidelines -->
+    <section class="section guidelines" id="guidelines">
+        <h2>Stadium Guidelines</h2>
+
+        <div class="guideline-grid">
+            <div class="guideline-card">
+                <h3>🎟️ Valid Tickets</h3>
+                <p>Carry your valid ticket or digital booking confirmation.</p>
+            </div>
+
+            <div class="guideline-card">
+                <h3>🚫 Prohibited Items</h3>
+                <p>Do not carry prohibited items into the stadium.</p>
+            </div>
+
+            <div class="guideline-card">
+                <h3>⏰ Arrive Early</h3>
+                <p>Reach the stadium early to complete security checks.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: support@iplticketbooking.com</p>
+        <p>For ticket booking assistance, contact our support team.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 IPL Ticket Booking | Activity 8</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
